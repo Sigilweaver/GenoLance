@@ -13,6 +13,8 @@ variants can be queried, joined against ClinVar, and compared across
 samples entirely out of a single process - no Spark, no cloud, no
 GenomicsDB.
 
+If GenoLance is useful to you, starring the repo helps other people find it.
+
 ## Exit codes
 
 `0` success; `1` internal, I/O or storage-engine error; `2` usage error or a
